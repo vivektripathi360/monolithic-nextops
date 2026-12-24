@@ -1,4 +1,4 @@
-resource "azurerm_virtual_network" "vnet1" {
+resource "azurerm_virtual_network" "vnet2" {
   for_each            = var.vnet
   name                = each.value.vnet_name
   resource_group_name = each.value.resource_group

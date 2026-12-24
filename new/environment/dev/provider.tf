@@ -1,4 +1,5 @@
 terraform {
+  required_version = ">= 1.5.0"
   required_providers {
     azurerm = {
       source  = "hashicorp/azurerm"
@@ -13,7 +14,7 @@ terraform {
   #   key                  = "terraform.tfstate"
   # }
 }
-  provider "azurerm" {
-    features {}
-    subscription_id = "1508d32f-1638-4da7-b968-4668dabf11b0"
-  }
+provider "azurerm" {
+  features {}
+  subscription_id = "1508d32f-1638-4da7-b968-4668dabf11b0"
+}

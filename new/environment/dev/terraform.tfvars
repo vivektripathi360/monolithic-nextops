@@ -17,8 +17,8 @@ vnet6 = {
 
 
 subnet = {
-  subnet1 = {
-    subnet_name      = "subnet9"
+  subnet_frontend = {
+    subnet_name      = "subnet_ui"
     resource_group   = "rg1"
     vnet_name        = "vnet_name"
     address_prefixes = ["10.0.1.0/24"]
@@ -27,7 +27,7 @@ subnet = {
 }
 
 pip = {
-  ip = {
+  frontend_ip = {
     pip_name          = "public_ip"
     resource_group    = "rg1"
     location          = "eastus"
@@ -36,7 +36,7 @@ pip = {
 }
 
 vm = {
-  vms = {
+ frontend_vms = {
     vm_name        = "front-vm"
     location       = "eastus"
     resource_group = "rg1"
@@ -46,6 +46,7 @@ vm = {
     admin_password = "Password1234!"
     subnet_name    = "subnet9"
     vnet_name      = "vnet_name"
+    pip_name       = "public_ip"
 
   }
 }
