@@ -5,11 +5,11 @@ data "azurerm_subnet" "data-subnet" {
   resource_group_name  = each.value.resource_group
 }
 
-# data "azurerm_public_ip" "example" {
-#   for_each = var.pip
-#   name                = each.value.pip_name
-#   resource_group_name = each.value.resource_group
-# }
+data "azurerm_public_ip" "pip" {
+  for_each = var.vm
+  name                = each.value.pip_name
+  resource_group_name = each.value.resource_group
+}
 
 resource "azurerm_network_interface" "nic" {
   for_each            = var.vm

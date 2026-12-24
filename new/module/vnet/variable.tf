@@ -1,3 +1,1 @@
-variable "vnet" {
-  
-}
+variable "vnet" {}

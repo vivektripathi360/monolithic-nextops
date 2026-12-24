@@ -1,3 +1,1 @@
-variable "pip" {
-  
-}
+variable "pip" {}
